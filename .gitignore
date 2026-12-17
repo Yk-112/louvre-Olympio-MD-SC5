@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+data/verite_partie.json
+data/journal_enquete.txt
+data/rapport_final.txt
